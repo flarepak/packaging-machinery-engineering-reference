@@ -1,0 +1,10 @@
+region,countries_examples,single_phase_v,three_phase_v,frequency_hz,plug_standard,certification,recommended_port_cif,regional_hub_url
+North America,USA / Canada,110V-120V,208V / 240V / 480V,60Hz,NEMA 5-15 / L15-20,UL-ready / CE,Los Angeles / Long Beach / NY / Montreal,https://www.flarepak.com/
+DACH & Central Europe,Germany / Austria / Switzerland / Netherlands,230V,400V,50Hz,Schuko Type F / CEE 16A-32A,CE,Hamburg / Bremerhaven / Rotterdam,https://www.flarepak.com/de/
+Francophone Europe & Africa,France / Belgium / Morocco / Cote d'Ivoire,230V,400V,50Hz,Type E / CEE,CE,Le Havre / Marseille / Antwerp / Casablanca,https://www.flarepak.com/fr/
+UK & Ireland,United Kingdom / Ireland,230V,400V,50Hz,BS 1363 Type G / CEE,UKCA / CE,Felixstowe / Southampton,https://www.flarepak.com/
+Latin America (60Hz),Mexico / Colombia / Peru / Ecuador,110V-120V / 220V,220V / 440V,60Hz,NEMA / Industrial 3P,CE,Manzanillo / Buenaventura / Callao,https://www.flarepak.com/es/
+South America (50Hz),Chile / Argentina / Uruguay,220V,380V,50Hz,Type L / Type I / CEE,CE,Valparaiso / San Antonio / Buenos Aires,https://www.flarepak.com/es/
+Brazil,Brazil (SP / RJ / Sul / Nordeste),127V / 220V,220V / 380V,60Hz,NBR 14136 / Steck Industrial,CE,Santos / Itajai / Paranagua,https://www.flarepak.com/pt/
+Oceania,Australia / New Zealand,230V-240V,400V-415V,50Hz,AS/NZS 3112 Type I,CE,Sydney / Melbourne / Brisbane / Auckland,https://www.flarepak.com/
+Middle East (GCC),UAE / Saudi Arabia / Qatar,230V,400V,50Hz / 60Hz (KSA),Type G / Industrial CEE,CE,Jebel Ali / Dammam / Jeddah,https://www.flarepak.com/
